@@ -22,7 +22,7 @@ The ALU is designed using a modular approach, with individual Verilog modules fo
 
 The following image shows the integrated circuit containing all supported operations and their respective modules.
 
-![Final 4-Bit ALU Circuit](images/final-alu.png)
+![Final 4-Bit ALU Circuit](https://github.com/AK-Bishnu/RUET-CSE-Courses/blob/main/Core-Courses/Computer-Architecture/Screenshot%202026-11-06%20164059.png)
 
 ---
 
