@@ -1,6 +1,6 @@
 # 4-Bit Arithmetic Logic Unit (ALU)
 
-A modular **4-bit ALU** implemented using Verilog as part of the Computer Architecture coursework.
+A modular **4-bit ALU** implemented as part of the Computer Architecture coursework.
 
 The ALU supports multiple arithmetic, logical, and bitwise operations. Each operation is implemented as a separate module and integrated into the final ALU circuit.
 
@@ -26,6 +26,4 @@ The following image shows the integrated circuit containing all supported operat
 
 ---
 
-**Technology:** Verilog HDL
 
-**Course:** Computer Architecture
