@@ -2,9 +2,7 @@
 
 A collection of practical software development projects completed as part of my Courses in CSE in RUET.
 
-
-
-##  Projects
+## Projects
 
 ### 1. CSE-2100 — Software Development Project I
 
@@ -31,5 +29,21 @@ A full-stack e-commerce application featuring product browsing, authentication, 
 - **Focus:** Full-stack web application development and REST API integration.
 
 🔗 **Repository:** [EasyTrade](https://github.com/AK-Bishnu/Easytrade)
+
+---
+
+### 3. CSE-3200 — Software Development Project II
+
+**Project:** JobFit
+
+A hybrid NLP-based job matching application that extracts structured information from job descriptions and evaluates compatibility with a candidate's profile.
+
+- **Backend:** Python, FastAPI
+- **NLP & ML:** Groq LLM, Sentence Transformers, Scikit-learn
+- **Database:** SQLite
+- **Frontend:** HTML, CSS, JavaScript
+- **Focus:** NLP-based information extraction, semantic similarity, and end-to-end application development using Docker.
+
+🔗 **Repository:** [JobFit](https://github.com/AK-Bishnu/AI-ML-Engineering/tree/main/NLP/JobFit)
 
 ---
